@@ -16,3 +16,8 @@ Quand il y a du nouveau, un bouton **Mettre à jour** apparaît en haut de Citru
 
 ## Tes données
 Elles restent sur ton Mac. Citrus va sur internet pour deux choses : la météo, si tu choisis une ville, avec une position arrondie, et une fois par jour pour savoir s'il existe une nouvelle version.
+
+## Droits
+© 2026 LeYuzuu. Tous droits réservés. Tu peux télécharger Citrus et t'en servir gratuitement. Il est interdit de le copier, de le modifier, de le redistribuer ou de le vendre sans mon accord, tout comme ses dessins et ses musiques.
+
+Le bruit du clavier vient de [kbsim](https://github.com/tplai/kbsim), de Thomas Lai, sous licence MIT. Il garde sa propre licence.
