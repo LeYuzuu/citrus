@@ -2,6 +2,8 @@
 
 Une petite app Mac qui suit ton temps de travail, façon jeu en pixels. Chaque projet est un agrume, et ton île pousse pendant que tu travailles.
 
+**Version alpha.** C'est le tout début : il peut rester des bugs, et des choses vont encore changer.
+
 ## Installer
 1. Télécharge le fichier `Citrus-….zip` de la [dernière version](../../releases/latest), puis ouvre-le.
 2. Glisse **Citrus** dans ton dossier **Applications**, et ouvre-le depuis ce dossier.
